@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-03_17:00:20.844",
+  "last_updated": "2026-12-03_17:15:20.340",
   "items": [
     {
       "Time&Event": "TotalOrange",
-      "Value": 2742
+      "Value": 2744
     },
     {
       "Time&Event": "TotalBlue",
-      "Value": 2997
+      "Value": 3003
     },
     {
       "Time&Event": "2026-12-03_SumOrange",
-      "Value": 15
+      "Value": 17
     },
     {
       "Time&Event": "2026-12-03_SumBlue",
-      "Value": 22
+      "Value": 28
     },
     {
       "Time&Event": "2026-12-02_SumOrange",
