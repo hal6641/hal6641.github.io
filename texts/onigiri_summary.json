@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09_22:00:20.367",
+  "last_updated": "2026-12-09_22:15:20.517",
   "items": [
     {
       "Time&Event": "TotalOrange",
@@ -360,10 +360,6 @@
     {
       "Time&Event": "2026-10-26_SumBlue",
       "Value": 64
-    },
-    {
-      "Time&Event": "2026-10-25_SumOrange",
-      "Value": 47
     },
     {
       "Time&Event": "2026-10-25_SumBlue",
