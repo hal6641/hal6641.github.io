@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-12_23:00:20.258",
+  "last_updated": "2026-12-12_23:15:20.331",
   "items": [
     {
       "Time&Event": "TotalOrange",
-      "Value": 2847
+      "Value": 2849
     },
     {
       "Time&Event": "TotalBlue",
-      "Value": 3080
+      "Value": 3084
     },
     {
       "Time&Event": "2026-12-12_SumOrange",
-      "Value": 30
+      "Value": 32
     },
     {
       "Time&Event": "2026-12-12_SumBlue",
-      "Value": 16
+      "Value": 20
     },
     {
       "Time&Event": "2026-12-11_SumBlue",
@@ -356,10 +356,6 @@
     {
       "Time&Event": "2026-10-29_SumBlue",
       "Value": 62
-    },
-    {
-      "Time&Event": "2026-10-28_SumOrange",
-      "Value": 33
     },
     {
       "Time&Event": "2026-10-28_SumBlue",
